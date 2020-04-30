@@ -1,1 +1,1 @@
-Access http://software-include.ro for more information or for contact
+No info
